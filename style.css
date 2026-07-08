@@ -1,0 +1,10 @@
+.vote {
+    top: 0;
+    right: 20px;
+}
+
+body {
+    font-family: 'segeo ui light';
+    background-color: #131722;
+    color: #fff;
+}
